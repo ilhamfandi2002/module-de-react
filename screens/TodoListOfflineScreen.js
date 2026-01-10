@@ -83,7 +83,7 @@ export default function TodoListOfflineScreen() {
              <Text>{item.title}</Text> 
  
              <Button 
-               title="j"
+               title="modifier"
 
 
 
